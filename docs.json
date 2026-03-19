@@ -1,68 +1,153 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Pretii",
   "colors": {
     "primary": "#16A34A",
     "light": "#07C983",
     "dark": "#15803D"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "/logo/favicon.ico",
   "navigation": {
     "tabs": [
       {
         "tab": "Guides",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Getting Started",
             "pages": [
-              "index",
               "quickstart",
-              "development"
+              "getting-started/creating-an-account",
+              "getting-started/create-a-business",
+              "getting-started/select-currency",
+              "getting-started/dashboard"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Invoices",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "invoices/create-an-invoice",
+              "invoices/save-an-invoice",
+              "invoices/send-an-invoice",
+              "invoices/add-client-to-invoice",
+              "invoices/add-line-item-to-invoice",
+              "invoices/markup-to-invoice",
+              "invoices/discount-to-invoice",
+              "invoices/request-a-deposit",
+              "invoices/payment-schedule",
+              "invoices/add-tax-to-invoice",
+              "invoices/add-tip-to-invoice"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Estimates",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "estimates/create-an-estimate",
+              "estimates/save-an-estimate",
+              "estimates/send-an-estimate",
+              "estimates/add-client-to-estimate",
+              "estimates/add-line-items-to-estimate",
+              "estimates/add-markup-to-estimate",
+              "estimates/add-discount-to-estimate",
+              "estimates/request-a-deposit",
+              "estimates/payment-schedule",
+              "estimates/add-tax-to-estimate"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Document features",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API reference",
-        "groups": [
-          {
-            "group": "API documentation",
-            "pages": [
-              "api-reference/introduction"
+              "document-features/accepting-online-payments",
+              "document-features/cover-processing-fee",
+              "document-features/let-customer-add-a-tip",
+              "document-features/auto-generate-invoice",
+              "document-features/signatures",
+              "document-features/add-contracts",
+              "document-features/additional-notes",
+              "document-features/photos",
+              "document-features/attachments",
+              "document-features/private-notes",
+              "document-features/create-document-template",
+              "document-features/duplicate-template",
+              "document-features/view-or-print-document",
+              "document-features/delete-document"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "payments",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "payments/add-payments",
+              "payments/onboard-with-stripe",
+              "payments/onboard-with-paypal"
+            ]
+          },
+          {
+            "group": "QuickBooks",
+            "pages": [
+              "quickbooks/add-to-quickbooks",
+              "quickbooks/sync-with-quickbooks"
+            ]
+          },
+          {
+            "group": "Client",
+            "pages": [
+              "client/add-client",
+              "client/group-clients"
+            ]
+          },
+          {
+            "group": "Items",
+            "pages": [
+              "items/add-items",
+              "items/group-items"
+            ]
+          },
+          {
+            "group": "Tax",
+            "pages": [
+              "tax/add-tax"
+            ]
+          },
+          {
+            "group": "Subscription",
+            "pages": [
+              "subscription/available-plans",
+              "subscription/start-a-plan",
+              "subscription/upgrade-your-plan",
+              "subscription/downgrade-your-plan",
+              "subscription/cancel-your-plan",
+              "subscription/manage-your-plan"
+            ]
+          },
+          {
+            "group": "Portal",
+            "pages": [
+              "portal/create-your-own-portal",
+              "portal/customise-your-portal"
+            ]
+          },
+          {
+            "group": "notifications",
+            "pages": [
+              "notifications/notification-emails"
+            ]
+          },
+          {
+            "group": "Account",
+            "pages": [
+              "account/manage-account",
+              "account/update-business-details",
+              "account/delete-account"
+            ]
+          },
+          {
+            "group": "Settings",
+            "pages": [
+              "settings/add-social-links",
+              "settings/styling-your-documents",
+              "settings/add-taxes",
+              "settings/add-line-item-markup",
+              "settings/add-contracts"
             ]
           }
         ]
@@ -71,52 +156,62 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
+          "anchor": "Website",
+          "href": "https://pretii.online",
+          "icon": "globe"
         },
         {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "Pricing",
+          "href": "https://pretii.online/#pricing",
+          "icon": "tag"
+        },
+        {
+          "anchor": "Portal",
+          "href": "https://pretii.bio/portal",
+          "icon": "lock"
         }
       ]
     }
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/logo/PretiiBlack.png",
+    "dark": "/logo/PretiiWhite.png"
+  },
+  "background": {
+    "decoration": "gradient",
+    "color": {
+      "light": "#F8FAFC",
+      "dark": "#0A0D0D"
+    }
   },
   "navbar": {
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "mailto:hello@pretii.online"
       }
     ],
     "primary": {
       "type": "button",
       "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "href": "https://pretii.online/dashboard"
     }
   },
   "contextual": {
     "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "website": "https://pretii.online"
     }
   }
 }
